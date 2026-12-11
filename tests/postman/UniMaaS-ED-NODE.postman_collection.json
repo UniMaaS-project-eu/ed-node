@@ -4557,44 +4557,40 @@
   ],
   "variable": [
     {
-      "key": "HOST",
-      "value": ""
-    },
-    {
       "key": "IssuerPort",
-      "value": ""
+      "value": "7000"
     },
     {
       "key": "Connector1Port",
-      "value": ""
+      "value": "9876"
     },
     {
       "key": "Connector1DID",
-      "value": ""
+      "value": "did:web:edc-proxy-connector1%3A80:connector1"
     },
     {
       "key": "Connector2Port",
-      "value": ""
+      "value": "9877"
     },
     {
       "key": "Connector2DID",
-      "value": ""
+      "value": "did:web:edc-proxy-connector2%3A80:connector2"
     },
     {
       "key": "Connector2Fuseki",
-      "value": ""
+      "value": "http://admin:mypassword@michel-laptop:3032"
     },
     {
       "key": "ConnectorCPPort",
-      "value": ""
+      "value": "9879"
     },
     {
       "key": "ConnectorCPDID",
-      "value": ""
+      "value": "did:web:edc-proxy-connectorcp%3A80:connectorcp"
     },
     {
       "key": "FederatedCatalogPortCatalog",
-      "value": ""
+      "value": "8184"
     },
     {
       "key": "POLICY_ID_RDF",
@@ -4619,6 +4615,10 @@
     {
       "key": "QUOTE_AUTHORIZATION_RDF",
       "secret": true
+    },
+    {
+      "key": "HOST",
+      "value": ""
     }
   ]
 }
