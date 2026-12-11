@@ -1,5 +1,7 @@
 # 2026-09 review demo
 
+This is the cheat sheet for running the review demo.
+
 ## Set up
 - keycloak clients
   - did:web:edc-proxy-connector1%3A80:connector1
